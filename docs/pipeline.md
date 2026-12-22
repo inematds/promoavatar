@@ -65,8 +65,8 @@ seção abaixo), não processamento nosso.
 | reagir a `exit != 0` de algum portão | **LLM** | idem |
 | headline, hook, segmentação e tempos | **nada** — vêm da fase 1 e do transcript | `preparar.py` |
 | escolha do layout | **nada** — decorre do formato editorial | `templates/mapa.json` |
-| transcrição do avatar (corte de silêncio, legenda palavra-a-palavra) | **IA, não LLM** | Whisper via **Groq** |
-| imagens da capa | **IA, não LLM** | **flux2-klein** (inemaimg, `localhost:8000`) |
+| transcrição do avatar (corte de silêncio, legenda palavra-a-palavra) | **IA, não LLM** | quem o painel escolher (`INEMA_TRANSCRICAO_*`; hoje Whisper local) |
+| imagens da capa | **IA, não LLM** | quem o painel escolher (`INEMA_IMAGEM_*`; hoje Codex) |
 | HTML → frames → MP4 | **sem IA** | Hyperframes / Remotion |
 | corte, mixagem, ducking, encode | **sem IA** | FFmpeg |
 
